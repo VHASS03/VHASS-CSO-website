@@ -1,0 +1,45 @@
+.incident-table__count {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--color-critical);
+  background: var(--color-critical-light);
+  padding: 3px 12px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-critical-border);
+}
+
+.incident-table__scroll {
+  overflow-x: auto;
+}
+
+.incident-table__student {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  white-space: nowrap;
+}
+
+.incident-table__mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+.incident-table__actions {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.incident-table__row--active {
+  background: var(--color-critical-light) !important;
+}
+
+.incident-table__row--active:hover {
+  background: #FFE0E0 !important;
+}
+
+.incident-table__empty {
+  text-align: center;
+  padding: var(--space-4xl) !important;
+  color: var(--color-text-muted);
+  font-size: var(--fs-md);
+}

@@ -1,0 +1,52 @@
+.recent-incidents__scroll {
+  overflow-x: auto;
+}
+
+.recent-incidents__student {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  white-space: nowrap;
+}
+
+.recent-incidents__name {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+}
+
+.recent-incidents__roll {
+  font-size: var(--fs-xs);
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+}
+
+.recent-incidents__mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+}
+
+.recent-incidents__resolution {
+  font-size: var(--fs-xs);
+  max-width: 180px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent-incidents__remarks {
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  max-width: 160px;
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.recent-incidents__empty {
+  text-align: center;
+  padding: var(--space-4xl) !important;
+  color: var(--color-text-muted);
+  font-size: var(--fs-md);
+}

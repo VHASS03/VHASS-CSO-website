@@ -1,0 +1,151 @@
+.outpass__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin-bottom: var(--space-2xl);
+}
+
+.outpass__stat-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.outpass__stat-value {
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-extrabold);
+  color: var(--color-text-primary);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.outpass__stat-label {
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  font-weight: var(--fw-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.outpass__chart-card {
+  padding: var(--space-2xl);
+}
+
+.outpass__chart-title {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  margin: 0 0 var(--space-sm);
+}
+
+.outpass__chart-legend {
+  display: flex;
+  gap: var(--space-xl);
+  margin-bottom: var(--space-lg);
+}
+
+.outpass__legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  font-weight: var(--fw-medium);
+}
+
+.outpass__legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+}
+
+.outpass__legend-dot--leaving {
+  background: var(--color-btn-darker);
+}
+
+.outpass__legend-dot--returning {
+  background: var(--color-warning);
+}
+
+.outpass__chart {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+  height: 160px;
+  border-bottom: 1px solid var(--color-border-light);
+  padding-bottom: var(--space-sm);
+}
+
+.outpass__chart-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  min-width: 0;
+}
+
+.outpass__chart-bars {
+  display: flex;
+  gap: 3px;
+  align-items: flex-end;
+  height: 140px;
+  width: 100%;
+  justify-content: center;
+}
+
+.outpass__chart-bar {
+  width: 12px;
+  min-height: 4px;
+  border-radius: 3px 3px 0 0;
+  position: relative;
+  transition: height var(--transition-base);
+}
+
+.outpass__chart-bar--leaving {
+  background: var(--color-btn-darker);
+}
+
+.outpass__chart-bar--returning {
+  background: var(--color-warning);
+}
+
+.outpass__chart-bar-val {
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  display: none;
+}
+
+.outpass__chart-bar:hover .outpass__chart-bar-val {
+  display: block;
+}
+
+.outpass__chart-label {
+  font-size: 9px;
+  color: var(--color-text-muted);
+  font-weight: var(--fw-medium);
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .outpass__stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .outpass__stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .outpass__chart-bar {
+    width: 8px;
+  }
+}

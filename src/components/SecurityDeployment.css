@@ -1,0 +1,116 @@
+.sec-deploy__shifts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.sec-deploy__shift {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-card);
+}
+
+.sec-deploy__shift--active {
+  border-color: var(--color-btn-darker);
+  border-width: 2px;
+}
+
+.sec-deploy__shift-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  margin: 0 0 var(--space-lg);
+}
+
+.sec-deploy__shift-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #CCC;
+}
+
+.sec-deploy__shift-dot--active {
+  background: var(--color-warning);
+  animation: pulse-dot 1.5s infinite;
+}
+
+.sec-deploy__shift-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+}
+
+.sec-deploy__metric {
+  text-align: center;
+}
+
+.sec-deploy__metric-val {
+  display: block;
+  font-size: var(--fs-2xl);
+  font-weight: var(--fw-extrabold);
+  color: var(--color-text-primary);
+  line-height: 1.1;
+}
+
+.sec-deploy__metric-label {
+  display: block;
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  font-weight: var(--fw-medium);
+  margin-top: 2px;
+}
+
+.sec-deploy__overview {
+  padding: var(--space-xl) var(--space-2xl);
+}
+
+.sec-deploy__overview-title {
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  margin: 0 0 var(--space-lg);
+}
+
+.sec-deploy__overview-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+}
+
+.sec-deploy__overview-item {
+  text-align: center;
+}
+
+.sec-deploy__overview-val {
+  display: block;
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+}
+
+.sec-deploy__overview-label {
+  display: block;
+  font-size: var(--fs-xs);
+  color: var(--color-text-secondary);
+  font-weight: var(--fw-medium);
+  margin-top: 2px;
+}
+
+@media (max-width: 1100px) {
+  .sec-deploy__shift-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .sec-deploy__shifts {
+    grid-template-columns: 1fr;
+  }
+  .sec-deploy__overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

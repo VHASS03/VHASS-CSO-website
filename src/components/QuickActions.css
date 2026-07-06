@@ -1,0 +1,25 @@
+.quick-actions__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.quick-actions__btn {
+  padding: var(--space-md) var(--space-xl);
+  font-size: var(--fs-sm);
+  min-width: 160px;
+  justify-content: flex-start;
+}
+
+.quick-actions__btn svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .quick-actions__grid {
+    flex-direction: column;
+  }
+  .quick-actions__btn {
+    width: 100%;
+  }
+}
